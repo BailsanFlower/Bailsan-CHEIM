@@ -1,3 +1,4 @@
+# The site is one self-contained page: index.html is published exactly as it is.
 [build]
-  command = "npm run build"
+  command = "rm -rf dist && mkdir -p dist && cp index.html dist/index.html"
   publish = "dist"
